@@ -1,0 +1,49 @@
+.hero-bg {
+            background-image:url('slide_3.png'), url('slide_vector_1.png');
+            background-repeat: no-repeat, no-repeat;
+            background-size: 800px 750px, 1150px 700px;
+            background-position: right, right;
+        }
+        
+        .nav-link {
+            position: relative;
+            
+        background-color: #f97316(--base-color);}
+
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: #f97316;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover:after {
+            width: 100%;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #f97316, #ec4899);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .explore-btn {
+  display: inline-block;
+  padding: 12px 32px;               /* px-8 py-3 */
+  border: 2px solid #f97316;          /* border-white */
+  border-radius: 9999px;            /* rounded-full */
+  font-weight: 500;                 /* font-medium */
+  color: #6844eb;                     /* text white */
+  background: transparent;          /* bg none */
+  text-decoration: none;            /* underline remove */
+  transition: all 0.3s ease;        /* hover smooth */
+}
+
+/* Hover effect */
+.explore-btn:hover {
+  background: #ec484b;                /* hover:bg-white */
+  color: #660b0b;                   /* hover:text-gray-900 */
+}

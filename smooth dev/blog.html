@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Haptic</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .nav-link {
+            position: relative;
+        }
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: #f97316;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover:after {
+            width: 100%;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #f97316, #ec4899);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .blog-bg {
+            background-image: url('http://static.photos/office/1200x630/15');
+            background-size: cover;
+            background-position: center;
+        }
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(249, 115, 22, 0.2);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-900 text-white">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-gray-900 bg-opacity-90 backdrop-filter backdrop-blur-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold gradient-text">HAPTIC</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link text-white hover:text-orange-500 transition">Home</a>
+                <a href="about.html" class="nav-link text-white hover:text-orange-500 transition">About</a>
+                <a href="portfolio.html" class="nav-link text-white hover:text-orange-500 transition">Portfolio</a>
+                <a href="blog.html" class="nav-link text-orange-500 hover:text-orange-500 transition">Blog</a>
+                <a href="service.html" class="nav-link text-white hover:text-orange-500 transition">Service</a>
+                <a href="contact.html" class="nav-link text-white hover:text-orange-500 transition">Contact</a>
+            </div>
+            <button class="md:hidden focus:outline-none">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="blog-bg pt-32 pb-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6" data-aos="fade-up">Our Blog</h1>
+            <div class="flex justify-center" data-aos="fade-up" data-aos-delay="100">
+                <a href="index.html" class="text-gray-300 hover:text-white transition">Home</a>
+                <span class="mx-2 text-gray-500">/</span>
+                <span class="text-orange-500">Blog</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Content -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Blog Post 1 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden transition-all duration-300 blog-card" data-aos="fade-up">
+                    <img src="http://static.photos/tech/640x360/1" alt="Blog Post" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-400 mb-3">
+                            <span>June 15, 2023</span>
+                            <span class="mx-2">•</span>
+                            <span>5 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">The Future of Web Development in 2023</h3>
+                        <p class="text-gray-400 mb-4">
+                            Exploring the latest trends and technologies that are shaping the future of web development...
+                        </p>
+                        <a href="#" class="text-orange-500 hover:text-orange-400 font-medium flex items-center transition">
+                            Read More <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 2 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden transition-all duration-300 blog-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/tech/640x360/2" alt="Blog Post" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-400 mb-3">
+                            <span>May 28, 2023</span>
+                            <span class="mx-2">•</span>
+                            <span>7 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">UX Design Principles for Better Conversion</h3>
+                        <p class="text-gray-400 mb-4">
+                            How thoughtful UX design can significantly improve your website's conversion rates...
+                        </p>
+                        <a href="#" class="text-orange-500 hover:text-orange-400 font-medium flex items-center transition">
+                            Read More <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 3 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden transition-all duration-300 blog-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/tech/640x360/3" alt="Blog Post" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-400 mb-3">
+                            <span>April 12, 2023</span>
+                            <span class="mx-2">•</span>
+                            <span>4 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">SEO Strategies That Actually Work in 2023</h3>
+                        <p class="text-gray-400 mb-4">
+                            Cutting through the noise with proven SEO strategies that deliver real results...
+                        </p>
+                        <a href="#" class="text-orange-500 hover:text-orange-400 font-medium flex items-center transition">
+                            Read More <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 4 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden transition-all duration-300 blog-card" data-aos="fade-up">
+                    <img src="http://static.photos/tech/640x360/4" alt="Blog Post" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-400 mb-3">
+                            <span>March 22, 2023</span>
+                            <span class="mx-2">•</span>
+                            <span>6 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Mobile App Development: Native vs Hybrid</h3>
+                        <p class="text-gray-400 mb-4">
+                            Comparing the pros and cons of native and hybrid mobile app development approaches...
+                        </p>
+                        <a href="#" class="text-orange-500 hover:text-orange-400 font-medium flex items-center transition">
+                            Read More <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 5 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden transition-all duration-300 blog-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/tech/640x360/5" alt="Blog Post" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-400 mb-3">
+                            <span>February 8, 2023</span>
+                            <span class="mx-2">•</span>
+                            <span>8 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Building Scalable Web Applications</h3>
+                        <p class="text-gray-400 mb-4">
+                            Architectural patterns and best practices for building web applications that scale...
+                        </p>
+                        <a href="#" class="text-orange-500 hover:text-orange-400 font-medium flex items-center transition">
+                            Read More <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 6 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden transition-all duration-300 blog-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/tech/640x360/6" alt="Blog Post" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-400 mb-3">
+                            <span>January 15, 2023</span>
+                            <span class="mx-2">•</span>
+                            <span>5 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">The Psychology of Color in Web Design</h3>
+                        <p class="text-gray-400 mb-4">
+                            How color choices influence user behavior and perception of your brand...
+                        </p>
+                        <a href="#" class="text-orange-500 hover:text-orange-400 font-medium flex items-center transition">
+                            Read More <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="flex justify-center mt-16" data-aos="fade-up">
+                <nav class="flex items-center space-x-2">
+                    <a href="#" class="px-4 py-2 border border-gray-700 rounded-md text-gray-400 hover:bg-gray-800 transition">Previous</a>
+                    <a href="#" class="px-4 py-2 bg-orange-500 rounded-md text-white">1</a>
+                    <a href="#" class="px-4 py-2 border border-gray-700 rounded-md text-gray-400 hover:bg-gray-800 transition">2</a>
+                    <a href="#" class="px-4 py-2 border border-gray-700 rounded-md text-gray-400 hover:bg-gray-800 transition">3</a>
+                    <a href="#" class="px-4 py-2 border border-gray-700 rounded-md text-gray-400 hover:bg-gray-800 transition">Next</a>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-gray-900 to-gray-800">
+        <div class="container mx-auto px-6 text-center" data-aos="fade-up">
+            <h2 class="text-4xl font-bold mb-6">Subscribe to Our Newsletter</h2>
+            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
+                Get the latest articles and resources sent straight to your inbox.
+            </p>
+            <form class="max-w-md mx-auto flex">
+                <input type="email" placeholder="Your email address" class="flex-grow px-4 py-3 rounded-l-md focus:outline-none bg-gray-700 text-white">
+                <button type="submit" class="px-6 py-3 bg-gradient-to-r from-orange-500 to-pink-500 rounded-r-md font-medium hover:opacity-90 transition">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div data-aos="fade-up">
+                    <h3 class="text-xl font-bold gradient-text mb-4">HAPTIC</h3>
+                    <p class="text-gray-400">
+                        We are a creative agency focused on delivering innovative digital solutions that drive results.
+                    </p>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="linkedin"></i></a>
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-orange-500 transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-orange-500 transition">About Us</a></li>
+                        <li><a href="service.html" class="text-gray-400 hover:text-orange-500 transition">Services</a></li>
+                        <li><a href="portfolio.html" class="text-gray-400 hover:text-orange-500 transition">Portfolio</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-orange-500 transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="text-lg font-bold mb-4">Categories</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Web Development</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">UI/UX Design</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Digital Marketing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Mobile Apps</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">SEO</a></li>
+                    </ul>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <h4 class="text-lg font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-start">
+                            <i data-feather="map-pin" class="w-5 h-5 mr-2 mt-1"></i>
+                            <span>123 Business Ave, Suite 101, San Francisco, CA 94107</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="w-5 h-5 mr-2"></i>
+                            <span>info@haptic.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="w-5 h-5 mr-2"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm" data-aos="fade-up">
+                <p>© 2023 Haptic. All rights reserved. Designed with passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+        
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('.md\\:hidden');
+        const navLinks = document.querySelector('.hidden.md\\:flex');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            navLinks.classList.toggle('hidden');
+            navLinks.classList.toggle('flex');
+            navLinks.classList.toggle('flex-col');
+            navLinks.classList.toggle('absolute');
+            navLinks.classList.toggle('top-16');
+            navLinks.classList.toggle('left-0');
+            navLinks.classList.toggle('right-0');
+            navLinks.classList.toggle('bg-gray-900');
+            navLinks.classList.toggle('p-4');
+            navLinks.classList.toggle('space-y-4');
+            navLinks.classList.toggle('space-x-8');
+        });
+    </script>
+</body>
+</html>

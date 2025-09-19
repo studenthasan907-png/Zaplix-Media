@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Haptic</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .nav-link {
+            position: relative;
+        }
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: #f97316;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover:after {
+            width: 100%;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #f97316, #ec4899);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .service-bg {
+            background-image: url('location-banner-3.webp');
+            background-size: cover;
+            background-position: center;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(249, 115, 22, 0.2);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-900 text-white">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-gray-900 bg-opacity-90 backdrop-filter backdrop-blur-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold gradient-text">HAPTIC</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link text-white hover:text-orange-500 transition">Home</a>
+                <a href="about.html" class="nav-link text-white hover:text-orange-500 transition">About</a>
+                <a href="portfolio.html" class="nav-link text-white hover:text-orange-500 transition">Portfolio</a>
+                <a href="blog.html" class="nav-link text-white hover:text-orange-500 transition">Blog</a>
+                <a href="service.html" class="nav-link text-orange-500 hover:text-orange-500 transition">Service</a>
+                <a href="contact.html" class="nav-link text-white hover:text-orange-500 transition">Contact</a>
+            </div>
+            <button class="md:hidden focus:outline-none">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="service-bg pt-32 pb-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6" data-aos="fade-up">Our Services</h1>
+            <div class="flex justify-center" data-aos="fade-up" data-aos-delay="100">
+                <a href="index.html" class="text-gray-300 hover:text-white transition">Home</a>
+                <span class="mx-2 text-gray-500">/</span>
+                <span class="text-orange-500">Services</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold mb-4">Comprehensive Digital Solutions</h2>
+                <p class="text-gray-400 max-w-3xl mx-auto">
+                    We offer end-to-end digital services to elevate your brand and maximize your online presence.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Video Production -->
+                <div class="bg-gray-800 p-8 rounded-xl service-card transition-all duration-300" data-aos="fade-up">
+                    <div class="w-16 h-16 bg-orange-500 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="video" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Video Production</h3>
+                    <p class="text-gray-400 mb-4">
+                        Professional video production services for commercials, explainers, and brand storytelling.
+                    </p>
+                    <ul class="space-y-2 text-gray-300 mb-6">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Concept development</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Professional filming</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Post-production</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="text-orange-500 hover:text-orange-400 font-medium flex items-center transition">
+                        Learn More <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- Website Design -->
+                <div class="bg-gray-800 p-8 rounded-xl service-card transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-pink-500 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="layout" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Website Design</h3>
+                    <p class="text-gray-400 mb-4">
+                        Custom, responsive websites designed for optimal user experience and conversion.
+                    </p>
+                    <ul class="space-y-2 text-gray-300 mb-6">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>UI/UX design</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>E-commerce solutions</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>CMS integration</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="text-orange-500 hover:text-orange-400 font-medium flex items-center transition">
+                        Learn More <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- Performance Marketing -->
+                <div class="bg-gray-800 p-8 rounded-xl service-card transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-purple-500 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="trending-up" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Performance Marketing</h3>
+                    <p class="text-gray-400 mb-4">
+                        Data-driven marketing strategies to maximize your advertising ROI.
+                    </p>
+                    <ul class="space-y-2 text-gray-300 mb-6">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>PPC campaign management</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Conversion optimization</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Retargeting strategies</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="text-orange-500 hover:text-orange-400 font-medium flex items-center transition">
+                        Learn More <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- SEO -->
+                <div class="bg-gray-800 p-8 rounded-xl service-card transition-all duration-300" data-aos="fade-up">
+                    <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="search" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">SEO Services</h3>
+                    <p class="text-gray-400 mb-4">
+                        Organic growth strategies to improve visibility and drive qualified traffic.
+                    </p>
+                    <ul class="space-y-2 text-gray-300 mb-6">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Keyword research</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Technical SEO audits</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Link building</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="text-orange-500 hover:text-orange-400 font-medium flex items-center transition">
+                        Learn More <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- SMM -->
+                <div class="bg-gray-800 p-8 rounded-xl service-card transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="share-2" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Social Media Marketing</h3>
+                    <p class="text-gray-400 mb-4">
+                        Strategic social media campaigns to engage your audience and grow your brand.
+                    </p>
+                    <ul class="space-y-2 text-gray-300 mb-6">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Content strategy</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Community management</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Paid social advertising</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="text-orange-500 hover:text-orange-400 font-medium flex items-center transition">
+                        Learn More <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Content Creation -->
+                <div class="bg-gray-800 p-8 rounded-xl service-card transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-yellow-500 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="edit" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Content Creation</h3>
+                    <p class="text-gray-400 mb-4">
+                        High-quality content that resonates with your audience and drives engagement.
+                    </p>
+                    <ul class="space-y-2 text-gray-300 mb-6">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Blog writing</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Copywriting</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Content strategy</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="text-orange-500 hover:text-orange-400 font-medium flex items-center transition">
+                        Learn More <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Video Editing -->
+                <div class="bg-gray-800 p-8 rounded-xl service-card transition-all duration-300" data-aos="fade-up">
+                    <div class="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="film" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Video Editing</h3>
+                    <p class="text-gray-400 mb-4">
+                        Professional post-production services to polish your video content.
+                    </p>
+                    <ul class="space-y-2 text-gray-300 mb-6">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Color grading</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Motion graphics</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Sound design</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="text-orange-500 hover:text-orange-400 font-medium flex items-center transition">
+                        Learn More <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Graphic Design -->
+                <div class="bg-gray-800 p-8 rounded-xl service-card transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-indigo-500 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="image" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Graphic Design</h3>
+                    <p class="text-gray-400 mb-4">
+                        Visually stunning designs that communicate your brand message effectively.
+                    </p>
+                    <ul class="space-y-2 text-gray-300 mb-6">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Logo design</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Marketing collateral</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Infographics</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="text-orange-500 hover:text-orange-400 font-medium flex items-center transition">
+                        Learn More <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Branding -->
+                <div class="bg-gray-800 p-8 rounded-xl service-card transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-pink-500 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="award" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Branding</h3>
+                    <p class="text-gray-400 mb-4">
+                        Comprehensive branding solutions to establish your unique identity.
+                    </p>
+                    <ul class="space-y-2 text-gray-300 mb-6">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Brand strategy</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Visual identity</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-5 h-5 text-orange-500 mr-2 mt-0.5"></i>
+                            <span>Brand guidelines</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="text-orange-500 hover:text-orange-400 font-medium flex items-center transition">
+                        Learn More <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Approach -->
+    <section class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold mb-4">Our Strategic Approach</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    We follow a proven methodology to deliver exceptional results for our clients.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center" data-aos="fade-up">
+                    <div class="w-20 h-20 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="target" class="w-10 h-10 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Goal Alignment</h3>
+                    <p class="text-gray-400">
+                        We begin by understanding your business objectives to create strategies that align with your goals.
+                    </p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-20 h-20 bg-pink-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="layers" class="w-10 h-10 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Integrated Solutions</h3>
+                    <p class="text-gray-400">
+                        Our services work together seamlessly to create a cohesive digital presence.
+                    </p>
+                </div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-20 h-20 bg-purple-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="bar-chart" class="w-10 h-10 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Data-Driven Execution</h3>
+                    <p class="text-gray-400">
+                        We measure everything and optimize based on performance data.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold mb-4">What Our Clients Say</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    Don't just take our word for it - here's what our clients have to say about working with us.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-800 p-8 rounded-xl" data-aos="fade-up">
+                    <div class="flex items-center mb-6">
+                        <img src="http://static.photos/people/80x80/1" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Rajesh Mehta</h4>
+                            <p class="text-gray-400 text-sm">CEO, TechSolutions</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        "Haptic transformed our digital presence. Their strategic approach to SEO and content marketing increased our organic traffic by 300% in just 6 months."
+                    </p>
+                    <div class="flex text-orange-500">
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-800 p-8 rounded-xl" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-6">
+                        <img src="http://static.photos/people/80x80/2" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Priya Sharma</h4>
+                            <p class="text-gray-400 text-sm">Marketing Director, UrbanFashion</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        "The paid media campaigns developed by Haptic delivered a 5x ROI for our ecommerce store. Their team is data-driven and truly understands performance marketing."
+                    </p>
+                    <div class="flex text-orange-500">
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-gray-900 to-gray-800">
+        <div class="container mx-auto px-6 text-center" data-aos="fade-up">
+            <h2 class="text-4xl font-bold mb-6">Ready to Grow Your Business?</h2>
+            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
+                Let's discuss how we can help you achieve your digital marketing goals.
+            </p>
+            <a href="contact.html" class="px-8 py-3 bg-gradient-to-r from-orange-500 to-pink-500 rounded-full font-medium hover:opacity-90 transition mr-4">Get Started</a>
+            <a href="#" class="px-8 py-3 border border-orange-500 text-orange-500 rounded-full font-medium hover:bg-orange-500 hover:text-white transition">Learn More</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div data-aos="fade-up">
+                    <h3 class="text-xl font-bold gradient-text mb-4">HAPTIC</h3>
+                    <p class="text-gray-400">
+                        We are a creative agency focused on delivering innovative digital solutions that drive results.
+                    </p>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="linkedin"></i></a>
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-orange-500 transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-orange-500 transition">About Us</a></li>
+                        <li><a href="service.html" class="text-gray-400 hover:text-orange-500 transition">Services</a></li>
+                        <li><a href="portfolio.html" class="text-gray-400 hover:text-orange-500 transition">Portfolio</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-orange-500 transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="text-lg font-bold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Video Production</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Website Design</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Performance Marketing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">SEO Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Social Media Marketing</a></li>
+                    </ul>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <h4 class="text-lg font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-start">
+                            <i data-feather="map-pin" class="w-5 h-5 mr-2 mt-1"></i>
+                            <span>123 Business Ave, Suite 101, San Francisco, CA 94107</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="w-5 h-5 mr-2"></i>
+                            <span>info@haptic.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="w-5 h-5 mr-2"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm" data-aos="fade-up">
+                <p>© 2023 Haptic. All rights reserved. Designed with passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+        
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('.md\\:hidden');
+        const navLinks = document.querySelector('.hidden.md\\:flex');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            navLinks.classList.toggle('hidden');
+            navLinks.classList.toggle('flex');
+            navLinks.classList.toggle('flex-col');
+            navLinks.classList.toggle('absolute');
+            navLinks.classList.toggle('top-16');
+            navLinks.classList.toggle('left-0');
+            navLinks.classList.toggle('right-0');
+            navLinks.classList.toggle('bg-gray-900');
+            navLinks.classList.toggle('p-4');
+            navLinks.classList.toggle('space-y-4');
+            navLinks.classList.toggle('space-x-8');
+        });
+    </script>
+</body>
+</html>

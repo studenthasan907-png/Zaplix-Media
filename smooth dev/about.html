@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Haptic</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .nav-link {
+            position: relative;
+        }
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: #f97316;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover:after {
+            width: 100%;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #f97316, #ec4899);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .about-bg {
+            background-image: url('360_F_548174244_zldfVmqVoQljoQwrZxltlHjHdQVzdSyV.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-900 text-white">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-gray-900 bg-opacity-90 backdrop-filter backdrop-blur-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold gradient-text">Zaplix Media</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link text-white hover:text-orange-500 transition">Home</a>
+                <a href="about.html" class="nav-link text-orange-500 hover:text-orange-500 transition">About</a>
+                <a href="portfolio.html" class="nav-link text-white hover:text-orange-500 transition">Portfolio</a>
+                <a href="blog.html" class="nav-link text-white hover:text-orange-500 transition">Blog</a>
+                <a href="service.html" class="nav-link text-white hover:text-orange-500 transition">Service</a>
+                <a href="contact.html" class="nav-link text-white hover:text-orange-500 transition">Contact</a>
+            </div>
+            <button class="md:hidden focus:outline-none">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="about-bg pt-32 pb-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6" data-aos="fade-up">About Us</h1>
+            <div class="flex justify-center" data-aos="fade-up" data-aos-delay="100">
+                <a href="index.html" class="text-gray-300 hover:text-white transition">Home</a>
+                <span class="mx-2 text-gray-500">/</span>
+                <span class="text-orange-500">About</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <img src="http://static.photos/office/640x360/5" alt="Our Team" class="rounded-xl shadow-2xl w-full">
+                </div>
+                <div data-aos="fade-left">
+                    <h2 class="text-4xl font-bold mb-6">Who We Are</h2>
+                    <p class="text-gray-400 mb-6">
+                        Haptic is a leading digital agency that specializes in creating innovative solutions for businesses of all sizes. Founded in 2015, we've grown from a small team of passionate developers to a full-service digital agency with clients worldwide.
+                    </p>
+                    <p class="text-gray-400 mb-8">
+                        Our mission is to help businesses thrive in the digital world by providing cutting-edge technology solutions, creative design, and strategic marketing services.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center mr-4">
+                                <i data-feather="check" class="w-5 h-5 text-white"></i>
+                            </div>
+                            <span class="font-medium">Creative Team</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center mr-4">
+                                <i data-feather="check" class="w-5 h-5 text-white"></i>
+                            </div>
+                            <span class="font-medium">Quality Services</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center mr-4">
+                                <i data-feather="check" class="w-5 h-5 text-white"></i>
+                            </div>
+                            <span class="font-medium">Innovative Solutions</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center mr-4">
+                                <i data-feather="check" class="w-5 h-5 text-white"></i>
+                            </div>
+                            <span class="font-medium">Customer Support</span>
+                        </div>
+                    </div>
+                    <a href="#" class="px-8 py-3 bg-gradient-to-r from-orange-500 to-pink-500 rounded-full font-medium hover:opacity-90 transition">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team -->
+    <section class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold mb-4">Meet Our Team</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    Our team of talented professionals is dedicated to delivering exceptional results for our clients.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-gray-900 rounded-xl overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                    <img src="/WhatsApp Image 2025-09-15 at 19.30.12_d1d1ea8a.jpg" alt="Team Member" class="w-full h-74 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1">Mohd Hasan</h3>
+                        <p class="text-orange-500 mb-4">CEO & Founder</p>
+                        <p class="text-gray-400 mb-4">
+                            Visionary leader with 15+ years of experience in digital transformation.
+                        </p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="twitter"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="linkedin"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-900 rounded-xl overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/people/640x360/12" alt="Team Member" class="w-full h-74 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1">Sarah Williams</h3>
+                        <p class="text-orange-500 mb-4">Creative Director</p>
+                        <p class="text-gray-400 mb-4">
+                            Design expert with a passion for creating beautiful user experiences.
+                        </p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="twitter"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="linkedin"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="dribbble"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-900 rounded-xl overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+                    <img src="http://static.photos/people/640x360/13" alt="Team Member" class="w-full h-74 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1">Michael Chen</h3>
+                        <p class="text-orange-500 mb-4">Lead Developer</p>
+                        <p class="text-gray-400 mb-4">
+                            Full-stack developer specializing in scalable web applications.
+                        </p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="twitter"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="linkedin"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-900 rounded-xl overflow-hidden" data-aos="fade-up" data-aos-delay="400">
+                    <img src="http://static.photos/people/640x360/14" alt="Team Member" class="w-full h-74 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1">Moazzam Siddiqui</h3>
+                        <p class="text-orange-500 mb-4">Marketing Manager</p>
+                        <p class="text-gray-400 mb-4">
+                            Digital marketing strategist with expertise in growth hacking.
+                        </p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="twitter"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="linkedin"></i></a>
+                            <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold mb-4">Our Core Values</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">
+                    These principles guide everything we do at Haptic and define who we are as a company.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-800 p-8 rounded-xl" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-orange-500 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i data-feather="heart" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-center">Passion</h3>
+                    <p class="text-gray-400 text-center">
+                        We're passionate about our work and committed to delivering exceptional results for our clients.
+                    </p>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-pink-500 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i data-feather="lightbulb" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-center">Innovation</h3>
+                    <p class="text-gray-400 text-center">
+                        We constantly push boundaries and explore new technologies to stay ahead of the curve.
+                    </p>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-xl" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-purple-500 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i data-feather="users" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-center">Collaboration</h3>
+                    <p class="text-gray-400 text-center">
+                        We believe in the power of teamwork and work closely with our clients to achieve shared goals.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-gray-900 to-gray-800">
+        <div class="container mx-auto px-6 text-center" data-aos="fade-up">
+            <h2 class="text-4xl font-bold mb-6">Ready to Work With Us?</h2>
+            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
+                Let's discuss how we can help you achieve your digital goals and take your business to the next level.
+            </p>
+            <a href="contact.html" class="px-8 py-3 bg-gradient-to-r from-orange-500 to-pink-500 rounded-full font-medium hover:opacity-90 transition">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div data-aos="fade-up">
+                    <h3 class="text-xl font-bold gradient-text mb-4">HAPTIC</h3>
+                    <p class="text-gray-400">
+                        We are a creative agency focused on delivering innovative digital solutions that drive results.
+                    </p>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition"><i data-feather="linkedin"></i></a>
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-orange-500 transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-orange-500 transition">About Us</a></li>
+                        <li><a href="service.html" class="text-gray-400 hover:text-orange-500 transition">Services</a></li>
+                        <li><a href="portfolio.html" class="text-gray-400 hover:text-orange-500 transition">Portfolio</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-orange-500 transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="text-lg font-bold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Web Development</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">App Development</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">UI/UX Design</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">Digital Marketing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-orange-500 transition">SEO Services</a></li>
+                    </ul>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <h4 class="text-lg font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-start">
+                            <i data-feather="map-pin" class="w-5 h-5 mr-2 mt-1"></i>
+                            <span>123 Business Ave, Suite 101, San Francisco, CA 94107</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="w-5 h-5 mr-2"></i>
+                            <span>info@haptic.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="w-5 h-5 mr-2"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm" data-aos="fade-up">
+                <p>© 2023 Haptic. All rights reserved. Designed with passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+        
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('.md\\:hidden');
+        const navLinks = document.querySelector('.hidden.md\\:flex');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            navLinks.classList.toggle('hidden');
+            navLinks.classList.toggle('flex');
+            navLinks.classList.toggle('flex-col');
+            navLinks.classList.toggle('absolute');
+            navLinks.classList.toggle('top-16');
+            navLinks.classList.toggle('left-0');
+            navLinks.classList.toggle('right-0');
+            navLinks.classList.toggle('bg-gray-900');
+            navLinks.classList.toggle('p-4');
+            navLinks.classList.toggle('space-y-4');
+            navLinks.classList.toggle('space-x-8');
+        });
+    </script>
+</body>
+</html>
